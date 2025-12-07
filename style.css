@@ -1,0 +1,158 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #87ceeb; /* Sky blue */
+  color: #b30000;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+.title {
+  font-size: 4.5rem;   /* Bigger letters */
+  font-weight: bold;
+}
+.subtitle {
+  font-size: 2.5rem;   /* Bigger subtitle */
+  font-weight: bold;
+}
+
+/* Introduction */
+.intro {
+  text-align: center;
+  padding: 40px;
+}
+.big-image {
+  width: 75%;
+  max-width: 900px;
+  margin-bottom: 20px;
+}
+.intro p {
+  font-size: 1.8rem;   /* Larger intro text */
+  font-weight: 500;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* Fighter Sections */
+.fighter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+}
+.fighter-img {
+  border: 5px solid #b30000;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+/* Jake Paul bigger */
+.fighter img[alt="Jake Paul"] {
+  width: 400px;   /* Bigger */
+  max-width: 100%;
+}
+
+/* Joshua slightly bigger */
+.fighter img[alt="Anthony Joshua"] {
+  width: 350px;   /* Slightly bigger */
+  max-width: 100%;
+}
+
+.info {
+  max-width: 500px;
+  margin: 20px;
+}
+.fighter h2 {
+  font-size: 2.5rem;   /* Bigger fighter names */
+  font-weight: bold;
+}
+.fighter p, .fighter ul {
+  font-size: 1.3rem;   /* Bigger fighter info text */
+}
+
+/* About Section */
+.about {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.6rem;   /* Bigger about text */
+  background-color: #ffffff;
+  border-top: 3px solid #b30000;
+  border-bottom: 3px solid #b30000;
+}
+.poster-big {
+  width: 75%;
+  max-width: 900px;
+  margin: 20px auto;
+  display: block;
+  border: 5px solid #b30000;
+  border-radius: 8px;
+}
+
+/* Countdown Section */
+.countdown {
+  text-align: center;
+  padding: 40px;
+  background-color: #b30000;
+  color: #ffffff;
+}
+.countdown h2 {
+  font-size: 3rem;   /* Bigger countdown title */
+  margin-bottom: 20px;
+}
+.timer {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.timer div {
+  background: #ffffff;
+  color: #b30000;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 2.5rem;   /* Bigger countdown numbers */
+  font-weight: bold;
+  width: 150px;
+  text-align: center;
+}
+.timer label {
+  display: block;
+  margin-top: 10px;
+  font-size: 1.2rem;   /* Bigger labels */
+  font-weight: normal;
+}
+
+/* Footer */
+footer {
+  background-color: #b30000;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  font-size: 1.2rem;   /* Bigger footer text */
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 2s ease-in;
+}
+.hover-zoom {
+  transition: transform 0.3s ease;
+}
+.hover-zoom:hover {
+  transform: scale(1.08); /* Stronger zoom */
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
